@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FerryTicket</string>
+    <string-array name="cities">
+        <item>Catalina Island</item>
+        <item>Long Beach</item>
+    </string-array>
+    <string name="spinnerPrompt">Select Route</string>
+</resources>
